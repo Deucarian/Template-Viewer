@@ -1,7 +1,7 @@
-# Deucarian Viewer Template
+# KernKit Viewer Template
 
-`com.deucarian.template.viewer` is the platform-neutral core for Deucarian
-viewers. It owns the reusable application lifecycle, model loading and
+`com.deucarian.template.viewer` is the platform-neutral core for viewers
+built with KernKits. It owns the reusable application lifecycle, model loading and
 presentation, selection, commands, authentication, diagnostics, rendering,
 navigation, and shell composition.
 
