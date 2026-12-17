@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.template.viewer",
-  "displayName": "Deucarian Viewer Template",
+  "displayName": "KernKit Viewer Template",
   "samplePolicy": "tool",
   "operationalPackage": true,
   "ownedCapabilities": [],
